@@ -1,0 +1,4 @@
+body { background: #fffdf7; }
+header { background: #1f5c3f; color: #fff; padding: 1.5rem 0; border-bottom: 6px solid #f2b705; }
+.btn-pesan { background: #f2b705; color: #1d1d1d; font-weight: 600; }
+.btn-pesan:hover { background: #d9a404; }

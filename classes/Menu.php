@@ -17,5 +17,4 @@ class Menu
     {
         return $this->daftar[$kode] ?? null;
     }
-}git add classes/Menu.php
-git commit -m "Perbaiki isi class Menu"
+}
